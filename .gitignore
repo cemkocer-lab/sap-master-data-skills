@@ -1,0 +1,5 @@
+*.local.xlsx
+outputs/
+private/
+.env
+__pycache__/

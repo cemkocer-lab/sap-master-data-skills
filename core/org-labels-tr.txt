@@ -1,0 +1,17 @@
+BUKRS=Şirket kodu
+VKORG=Satış organizasyonu
+VTWEG=Dağıtım kanalı
+SPART=Bölüm
+WERKS=Üretim yeri
+LGORT=Depo yeri
+EKORG=Satınalma organizasyonu
+EKGRP=Satınalma grubu
+BWKEY=Değerleme alanı
+BWTAR=Değerleme türü
+LGNUM=Depo numarası
+LGTYP=Depolama tipi
+VKBUR=Satış bürosu
+VKGRP=Satış grubu
+CREDIT_SGMNT=Kredi segmenti
+KKBER=Kredi kontrol alanı
+KOKRS=Kontrol alanı

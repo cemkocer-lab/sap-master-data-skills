@@ -1,0 +1,25 @@
+{
+  "version": "0.3.1",
+  "tabs": [
+    ["Proje ve Kapsam", "Proje bilgilerini girin ve ilgili ana veri nesnelerini seçin.", [1, 2, 3]],
+    ["Organizasyon ve SPRO", "Önce organizasyon kodlarını girin, sonra her SPRO kombinasyonunu tek satırda yazın.", [4, 5]],
+    ["Alanlar ve Değerler", "Alanları teyit edin ve proje için izinli değerleri girin.", [6, 7]],
+    ["Kurallar ve Referanslar", "Yalnızca işlem için gereken bölümleri doldurun.", [9, 8, 10, 11]],
+    ["Hedef Eşleştirme", "Kaynak alanları ayrı hedef dosyanın başlıklarına bağlayın.", [12]]
+  ],
+  "sections": {
+    "1": {"title": "Proje bilgileri", "row": 6, "capacity": 7},
+    "2": {"title": "Nesne ve işlem", "row": 17, "capacity": 12},
+    "3": {"title": "Görünüm kapsamı", "row": 33, "capacity": 996},
+    "4": {"title": "Organizasyon kodları", "row": 6, "capacity": 996},
+    "5": {"title": "SPRO tayinleri", "row": 1006, "capacity": 996,
+          "labels": ["Tayin türü", "Kombinasyon kimliği", "Bileşen sırası", "Kod 1", "Kod 2", "Kod 3", "Kod 4", "Teyit", "Kanıt", "IMG aktivitesi"]},
+    "6": {"title": "Alan kataloğu ve SAP alan seçimi", "row": 6, "capacity": 996},
+    "7": {"title": "İzinli değerler", "row": 1006, "capacity": 996},
+    "8": {"title": "Numara segmentleri", "row": 1006, "capacity": 996},
+    "9": {"title": "Alan bağımlılıkları", "row": 6, "capacity": 996},
+    "10": {"title": "Üretim kuralları", "row": 2006, "capacity": 996},
+    "11": {"title": "Referans kayıtları", "row": 3006, "capacity": 996},
+    "12": {"title": "Hedef dosya eşleştirmesi", "row": 6, "capacity": 996}
+  }
+}

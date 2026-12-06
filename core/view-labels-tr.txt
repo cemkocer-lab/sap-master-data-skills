@@ -1,0 +1,53 @@
+Genel iş ortağı verileri
+İş ortağı rolleri
+Adres
+Banka bilgileri
+Vergi numaraları
+Genel müşteri verileri
+Hesap yönetimi
+Ödeme işlemleri
+Yazışma
+İhtar
+Stopaj vergisi
+Satış
+Sevkiyat
+Faturalama
+Muhatap işlevleri
+Müşteri vergi sınıflandırması
+Müşteri malzeme bilgi kaydı (ilişkili)
+Kredi profili
+Kredi segmenti
+Temel veriler 1
+Temel veriler 2
+Ek veriler / ölçü birimleri
+Malzeme kısa metinleri
+Sınıflandırma (ilişkili)
+GTIN (ilişkili)
+Satış organizasyonu verileri 1
+Satış organizasyonu verileri 2
+Satış genel / üretim yeri
+Satış metni
+Malzeme vergi sınıflandırması
+Satınalma
+Satınalma siparişi metni
+Genel üretim yeri / depolama 1
+Genel üretim yeri / depolama 2
+Depo yeri
+MİP 1
+MİP 2
+MİP 3
+MİP 4
+İş çizelgeleme
+Tahmin
+Gelişmiş planlama
+Üretim versiyonları (ilişkili)
+Muhasebe 1
+Muhasebe 2
+Maliyet hesaplama 1
+Maliyet hesaplama 2
+Kalite yönetimi
+Depo yönetimi 1
+Depo yönetimi 2
+Depo ürünü
+Parti yönetimi
+Uluslararası ticaret
